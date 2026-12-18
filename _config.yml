@@ -4,7 +4,7 @@ site_theme               : "default"
 title                    : "Junteng Liu"
 title_separator          : "-"
 name                     : "Junteng Liu"
-description              : "Junteng Liu academic portfolio"
+description              : "Junteng Liu's academic portfolio"
 url                      : https://CrawlerDevastate.github.io
 baseurl                  : "/LJT-Homepage"
 repository               : "CrawlerDevastate/LJT-Homepage"
